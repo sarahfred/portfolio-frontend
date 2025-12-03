@@ -138,7 +138,7 @@ const Home: React.FC = () => {
             </div>
 
             <div
-                className="flex-1 h-full bg-no-repeat bg-cover bg-right flex flex-col justify-center items-center"
+                className="flex-1 h-full bg-no-repeat bg-cover bg-right flex flex-col justify-center items-center brightness-80"
                 style={{
                     backgroundImage: "url('/img/portfolio.jpeg')",
                 }}
