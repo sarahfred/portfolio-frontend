@@ -63,7 +63,7 @@ const Home: React.FC = () => {
             <div className="w-90 h-full bg-neutral-950 text-white flex flex-col items-center">
                 <div className="flex flex-col items-center mt-8">
                     <img
-                        src="/src/assets/img/portfolio.jpeg"
+                        src="/img/portfolio.jpeg"
                         alt="portfolio"
                         className="rounded-full h-36 w-36 border-8 border-white object-cover"
                     />
@@ -140,7 +140,7 @@ const Home: React.FC = () => {
             <div
                 className="flex-1 h-full bg-no-repeat bg-cover bg-right flex flex-col justify-center items-center"
                 style={{
-                    backgroundImage: "url('/src/assets/img/portfolio.jpeg')",
+                    backgroundImage: "url('/img/portfolio.jpeg')",
                 }}
             >
                 <h1 className="text-white font-extrabold text-5xl">
