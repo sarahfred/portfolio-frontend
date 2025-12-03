@@ -12,7 +12,7 @@ import {
 
 const roles = [
     "Designer",
-    "Frontend Developer",
+    "Front Developer",
     "Blogger",
     "Baker",
     "Cosmetologist",
